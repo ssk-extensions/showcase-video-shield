@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+	<name>plg_system_showcasevideoshield</name>
+	<author>SSK-Extensions (Schule für mittelalterlichen Schwertschaukampf UG)</author>
+	<authorUrl>https://ssk-extensions.de</authorUrl>
+	<creationDate>2026-12-02</creationDate>
+	<copyright>(C) 2026 SSK-Extensions (Schule für mittelalterlichen Schwertschaukampf UG)</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<version>1.0.0</version>
+	<description>PLG_SYSTEM_SHOWCASEVIDEOSHIELD_XML_DESCRIPTION</description>
+	<namespace path="src">SskExtensions\Plugin\System\Showcasevideoshield</namespace>
+	<files>
+		<folder plugin="showcasevideoshield">services</folder>
+		<folder>language</folder>
+		<folder>src</folder>
+	</files>
+	<media destination="plg_system_showcasevideoshield" folder="media">
+		<folder>css</folder>
+		<folder>js</folder>
+	</media>
+	<languages>
+		<language tag="en-GB">language/en-GB/plg_system_showcasevideoshield.ini</language>
+		<language tag="en-GB">language/en-GB/plg_system_showcasevideoshield.sys.ini</language>
+		<language tag="de-DE">language/de-DE/plg_system_showcasevideoshield.ini</language>
+		<language tag="de-DE">language/de-DE/plg_system_showcasevideoshield.sys.ini</language>
+	</languages>
+	<config>
+		<fields name="params">
+			<fieldset name="basic" label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_TAB_DISPLAY" addfieldprefix="SskExtensions\Plugin\System\Showcasevideoshield\Field">
+				<field name="ssk_schild" type="Schild" />
+				<field name="usage" type="note" class="alert alert-info"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_USAGE_LABEL"
+					description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_USAGE_DESC" />
+				<field name="two_click" type="radio" layout="joomla.form.field.radio.switcher" default="1"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_TWO_CLICK_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_TWO_CLICK_DESC">
+					<option value="0">JNO</option>
+					<option value="1">JYES</option>
+				</field>
+				<field name="nocookie" type="radio" layout="joomla.form.field.radio.switcher" default="1"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_NOCOOKIE_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_NOCOOKIE_DESC">
+					<option value="0">JNO</option>
+					<option value="1">JYES</option>
+				</field>
+				<field name="notice" type="list" default="long"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_NOTICE_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_NOTICE_DESC">
+					<option value="long">PLG_SYSTEM_SHOWCASEVIDEOSHIELD_NOTICE_LONG</option>
+					<option value="short">PLG_SYSTEM_SHOWCASEVIDEOSHIELD_NOTICE_SHORT_OPTION</option>
+					<option value="off">PLG_SYSTEM_SHOWCASEVIDEOSHIELD_NOTICE_OFF</option>
+				</field>
+				<field name="show_title" type="radio" layout="joomla.form.field.radio.switcher" default="1"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_SHOW_TITLE_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_SHOW_TITLE_DESC">
+					<option value="0">JNO</option>
+					<option value="1">JYES</option>
+				</field>
+				<field name="max_width" type="text" default="100%" size="12"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_MAX_WIDTH_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_MAX_WIDTH_DESC" />
+				<field name="ratio" type="list" default="16/9"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_RATIO_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_RATIO_DESC">
+					<option value="16/9">16:9</option>
+					<option value="4/3">4:3</option>
+					<option value="21/9">21:9</option>
+					<option value="1/1">1:1</option>
+					<option value="9/16">9:16</option>
+				</field>
+				<field name="controls" type="radio" layout="joomla.form.field.radio.switcher" default="1"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_CONTROLS_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_CONTROLS_DESC">
+					<option value="0">JNO</option>
+					<option value="1">JYES</option>
+				</field>
+				<field name="muted" type="radio" layout="joomla.form.field.radio.switcher" default="0"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_MUTED_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_MUTED_DESC">
+					<option value="0">JNO</option>
+					<option value="1">JYES</option>
+				</field>
+			</fieldset>
+			<fieldset name="grid" label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_TAB_GRID">
+				<field name="grid_usage" type="note" class="alert alert-info"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_GRID_USAGE_LABEL"
+					description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_GRID_USAGE_DESC" />
+				<field name="grid_columns" type="number" default="3" min="1" max="6"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_GRID_COLUMNS_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_GRID_COLUMNS_DESC" />
+				<field name="grid_format" type="list" default="landscape"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_GRID_FORMAT_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_GRID_FORMAT_DESC">
+					<option value="landscape">PLG_SYSTEM_SHOWCASEVIDEOSHIELD_FORMAT_LANDSCAPE</option>
+					<option value="portrait">PLG_SYSTEM_SHOWCASEVIDEOSHIELD_FORMAT_PORTRAIT</option>
+					<option value="square">PLG_SYSTEM_SHOWCASEVIDEOSHIELD_FORMAT_SQUARE</option>
+				</field>
+			</fieldset>
+			<fieldset name="previews" label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_TAB_PREVIEWS">
+				<field name="own_image" type="note" class="alert alert-info"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_OWN_IMAGE_LABEL"
+					description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_OWN_IMAGE_DESC" />
+				<field name="fetch_previews" type="radio" layout="joomla.form.field.radio.switcher" default="1"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_FETCH_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_FETCH_DESC">
+					<option value="0">JNO</option>
+					<option value="1">JYES</option>
+				</field>
+				<field name="preview_folder" type="text" default="images/videovorschau" size="40"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_FOLDER_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_FOLDER_DESC" />
+				<field name="per_request" type="number" default="3" min="1" max="20"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_PER_REQUEST_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_PER_REQUEST_DESC" />
+				<field name="timeout" type="number" default="6" min="2" max="30"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_TIMEOUT_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_TIMEOUT_DESC" />
+				<field name="catch_up" type="radio" layout="joomla.form.field.radio.switcher" default="0"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_CATCH_UP_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_CATCH_UP_DESC">
+					<option value="0">JNO</option>
+					<option value="1">JYES</option>
+				</field>
+				<field name="retry_days" type="number" default="7" min="1" max="90"
+					label="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_RETRY_LABEL" description="PLG_SYSTEM_SHOWCASEVIDEOSHIELD_RETRY_DESC" />
+			</fieldset>
+		</fields>
+	</config>
+</extension>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="package" method="upgrade">
+	<name>Showcase Video Shield</name>
+	<packagename>showcasevideoshield</packagename>
+	<author>SSK-Extensions (Schule für mittelalterlichen Schwertschaukampf UG)</author>
+	<authorUrl>https://ssk-extensions.de</authorUrl>
+	<creationDate>2026-12-02</creationDate>
+	<copyright>(C) 2026 SSK-Extensions (Schule für mittelalterlichen Schwertschaukampf UG)</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<version>1.0.0</version>
+	<description>Embeds YouTube and Vimeo videos with two-click privacy: preview from your own server, connection only after the click.</description>
+	<targetplatform name="joomla" version="(5|6)\..*" />
+	<php_minimum>8.1</php_minimum>
+	<scriptfile>script.php</scriptfile>
+	<blockChildUninstall>true</blockChildUninstall>
+	<changelogurl>https://ssk-extensions.de/updates/pkg_showcasevideoshield-changelog.xml</changelogurl>
+	<files>
+		<file type="plugin" id="showcasevideoshield" group="system">plg_system_showcasevideoshield.zip</file>
+	</files>
+	<updateservers>
+		<server type="extension" priority="1" name="Showcase Video Shield (SSK-Extensions)">https://ssk-extensions.de/updates/pkg_showcasevideoshield.xml</server>
+	</updateservers>
+</extension>
